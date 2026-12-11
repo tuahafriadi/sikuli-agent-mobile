@@ -1,0 +1,15 @@
+# Local release staging & APK binaries (upload via GitHub Releases, never commit to git)
+release-staging/
+*.apk
+*.aab
+*.jks
+*.keystore
+*.zip
+
+# Environment & secrets
+.env
+.env.*
+
+# OS artifacts
+.DS_Store
+Thumbs.db
