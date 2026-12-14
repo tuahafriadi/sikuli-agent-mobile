@@ -1,16 +1,16 @@
 <div align="center">
   <img src="assets/sikuli-logo.png" alt="Sikuli Agent Android" width="144" height="144">
   <h1>Sikuli Agent — Android</h1>
-  <p><sub><strong>🇮🇩 Bahasa Indonesia</strong> · <a href="#status-rilis--coming-soon">Status Rilis</a> · <a href="#spesifikasi--kompatibilitas-perangkat">Spesifikasi</a> · <a href="#fitur-utama">Fitur</a> · <a href="#keamanan--privasi-uu-pdp">Keamanan</a> · <a href="#troubleshooting--faq">FAQ</a></sub></p>
+  <p><sub><strong>🇮🇩 Bahasa Indonesia</strong> · <a href="#unduh-rilis-terbaru">Unduh</a> · <a href="#spesifikasi--kompatibilitas-perangkat">Spesifikasi</a> · <a href="#fitur-utama">Fitur</a> · <a href="#keamanan--privasi-uu-pdp">Keamanan</a> · <a href="#troubleshooting--faq">FAQ</a></sub></p>
   <p>
-    <a href="#status-rilis--coming-soon"><img src="https://img.shields.io/badge/release-Coming%20Soon-f59e0b?style=flat-square" alt="Release: Coming Soon"></a>
-    <img src="https://img.shields.io/badge/status-Preparing%20Stable%20Release-10b981?style=flat-square" alt="Status: Preparing Stable Release">
+    <a href="https://github.com/tuahafriadi/sikuli-agent-mobile/releases/latest"><img src="https://img.shields.io/github/v/release/tuahafriadi/sikuli-agent-mobile?label=release&color=10b981&style=flat-square" alt="Latest release"></a>
+    <a href="https://github.com/tuahafriadi/sikuli-agent-mobile/releases"><img src="https://img.shields.io/github/downloads/tuahafriadi/sikuli-agent-mobile/total?label=downloads&color=0ea5e9&style=flat-square" alt="Total downloads"></a>
     <img src="https://img.shields.io/badge/Android-7.0%2B%20(API%2024)-3ddc84?style=flat-square&logo=android&logoColor=white" alt="Android 7.0+">
     <img src="https://img.shields.io/badge/Signing-PKCS12%20Verified-6366f1?style=flat-square" alt="Signed Release APK">
     <a href="https://serojalabs.sbs/project/sikuli-agent-app/"><img src="https://img.shields.io/badge/website-serojalabs.sbs-0f172a?style=flat-square" alt="Website Seroja Labs"></a>
   </p>
   <p>
-    <a href="#status-rilis--coming-soon"><img src="assets/download-android.svg" alt="Sikuli Agent Android APK Coming Soon" height="48"></a>
+    <a href="https://github.com/tuahafriadi/sikuli-agent-mobile/releases/latest/download/Sikuli-Agent-v1.2.0.apk"><img src="assets/download-android.svg" alt="Download Sikuli Agent Android APK v1.2.0" height="48"></a>
     &nbsp;
     <a href="https://github.com/tuahafriadi/sikuli-agent-desktop"><img src="https://img.shields.io/badge/Windows%20Desktop-Coming%20Soon-0f172a?style=for-the-badge&logo=windows11&logoColor=38bdf8" alt="Sikuli Agent Desktop Coming Soon" height="48"></a>
   </p>
@@ -23,14 +23,19 @@
 
 ---
 
-## Status Rilis — Coming Soon
+## Unduh Rilis Terbaru
 
-> **Coming Soon:** Sikuli Agent Android saat ini sedang dalam tahap penyempurnaan akhir menuju rilis publik stabil. Berkas **Signed Release APK** dan **`SHA256SUMS.txt`** akan segera tersedia untuk diunduh secara terbuka di halaman [GitHub Releases](https://github.com/tuahafriadi/sikuli-agent-mobile/releases).
+Unduh berkas resmi dari halaman [GitHub Releases (`v1.2.0`)](https://github.com/tuahafriadi/sikuli-agent-mobile/releases/tag/v1.2.0):
 
-| Berkas | Format | Status | Fungsi |
-| :--- | :--- | :--- | :--- |
-| **Sikuli Agent Android (Universal)** | Signed Release APK (PKCS12) | **Coming Soon** | Mendukung *in-app PackageInstaller self-update* dengan signature permanen |
-| **`SHA256SUMS.txt`** | Plain Text | **Coming Soon** | Hash SHA-256 resmi untuk memverifikasi integritas APK sebelum dipasang |
+| Berkas | Format | Ukuran | Verifikasi & Fungsi | Tautan |
+| :--- | :--- | :--- | :--- | :--- |
+| **`Sikuli-Agent-v1.2.0.apk`** *(Disarankan)* | Universal Release APK | 44,72 MB | APK bertanda tangan permanen (PKCS12), mendukung *in-app PackageInstaller self-update* | [Unduh APK](https://github.com/tuahafriadi/sikuli-agent-mobile/releases/latest/download/Sikuli-Agent-v1.2.0.apk) |
+| **`SHA256SUMS.txt`** | Plain Text | < 1 KB | Hash SHA-256 resmi untuk memverifikasi keaslian APK sebelum dipasang | [Lihat Checksum](https://github.com/tuahafriadi/sikuli-agent-mobile/releases/latest/download/SHA256SUMS.txt) |
+
+**SHA-256 Resmi (`v1.2.0`):**
+```text
+68bb716a447627eda9769891de282b50cdc78a1a1ec8be48fbf6d63baee7dba3  Sikuli-Agent-v1.2.0.apk
+```
 
 ---
 
@@ -74,7 +79,7 @@ Satu APK universal untuk seluruh mahasiswa; status tier disinkronkan secara aman
 
 ## Panduan Instalasi
 
-1. Unduh **`Sikuli-Agent-v1.1.2.apk`** dari tombol di atas.
+1. Unduh **`Sikuli-Agent-v1.2.0.apk`** dari tombol di atas.
 2. *(Opsional namun disarankan)* Verifikasi hash SHA-256 berkas APK dengan `SHA256SUMS.txt`.
 3. Buka berkas APK di ponsel Anda. Jika Android meminta izin, aktifkan **Izinkan dari sumber ini (*Install unknown apps*)** untuk browser/file manager Anda.
 4. Selesaikan pemasangan dan masuk menggunakan akun SIKULI UMRI Anda.
