@@ -7,7 +7,7 @@
     <a href="https://github.com/tuahafriadi/sikuli-agent-mobile/releases"><img src="https://img.shields.io/github/downloads/tuahafriadi/sikuli-agent-mobile/total?label=downloads&color=0ea5e9&style=flat-square" alt="Total downloads"></a>
     <img src="https://img.shields.io/badge/Android-7.0%2B-3ddc84?style=flat-square&logo=android&logoColor=white" alt="Android 7.0+">
     <img src="https://img.shields.io/badge/Integrity-SHA--256%20Verified-6366f1?style=flat-square" alt="SHA-256 Verified">
-    <a href="https://serojalabs.sbs/project/sikuli-agent-app/"><img src="https://img.shields.io/badge/website-serojalabs.sbs-0f172a?style=flat-square" alt="Website Seroja Labs"></a>
+    <a href="https://serojalabs.sbs/sikuliagent"><img src="https://img.shields.io/badge/website-serojalabs.sbs-0f172a?style=flat-square" alt="Website Seroja Labs"></a>
   </p>
   <p>
     <a href="https://github.com/tuahafriadi/sikuli-agent-mobile/releases/latest/download/Sikuli-Agent-v1.3.0.apk"><img src="assets/download-android.svg" alt="Download Sikuli Agent Android APK v1.3.0 Flip" height="48"></a>
