@@ -1,16 +1,16 @@
 <div align="center">
   <img src="assets/sikuli-logo.png" alt="Sikuli Agent Android" width="144" height="144">
   <h1>Sikuli Agent — Android</h1>
-  <p><sub><strong>🇮🇩 Bahasa Indonesia</strong> · <a href="#status-rilis--coming-soon">Status Rilis</a> · <a href="#persyaratan-perangkat">Persyaratan</a> · <a href="#fitur-utama">Fitur</a> · <a href="#keamanan--privasi">Keamanan</a> · <a href="#pertanyaan-umum-faq">FAQ</a></sub></p>
+  <p><sub><strong>🇮🇩 Bahasa Indonesia</strong> · <a href="#unduh-rilis-terbaru">Unduh</a> · <a href="#persyaratan-perangkat">Persyaratan</a> · <a href="#fitur-utama">Fitur</a> · <a href="#keamanan--privasi">Keamanan</a> · <a href="#pertanyaan-umum-faq">FAQ</a></sub></p>
   <p>
-    <a href="#status-rilis--coming-soon"><img src="https://img.shields.io/badge/release-Coming%20Soon-f59e0b?style=flat-square" alt="Release: Coming Soon"></a>
-    <img src="https://img.shields.io/badge/status-Preparing%20Stable%20Release-10b981?style=flat-square" alt="Status: Preparing Stable Release">
+    <a href="https://github.com/tuahafriadi/sikuli-agent-mobile/releases/latest"><img src="https://img.shields.io/github/v/release/tuahafriadi/sikuli-agent-mobile?label=release&color=10b981&style=flat-square" alt="Latest release"></a>
+    <a href="https://github.com/tuahafriadi/sikuli-agent-mobile/releases"><img src="https://img.shields.io/github/downloads/tuahafriadi/sikuli-agent-mobile/total?label=downloads&color=0ea5e9&style=flat-square" alt="Total downloads"></a>
     <img src="https://img.shields.io/badge/Android-7.0%2B-3ddc84?style=flat-square&logo=android&logoColor=white" alt="Android 7.0+">
     <img src="https://img.shields.io/badge/Integrity-SHA--256%20Verified-6366f1?style=flat-square" alt="SHA-256 Verified">
     <a href="https://serojalabs.sbs/project/sikuli-agent-app/"><img src="https://img.shields.io/badge/website-serojalabs.sbs-0f172a?style=flat-square" alt="Website Seroja Labs"></a>
   </p>
   <p>
-    <a href="#status-rilis--coming-soon"><img src="assets/download-android.svg" alt="Sikuli Agent Android APK Coming Soon" height="48"></a>
+    <a href="https://github.com/tuahafriadi/sikuli-agent-mobile/releases/latest/download/Sikuli-Agent-v1.3.0.apk"><img src="assets/download-android.svg" alt="Download Sikuli Agent Android APK v1.3.0 Flip" height="48"></a>
     &nbsp;
     <a href="https://github.com/tuahafriadi/sikuli-agent-desktop"><img src="https://img.shields.io/badge/Windows%20Desktop-Coming%20Soon-0f172a?style=for-the-badge&logo=windows11&logoColor=38bdf8" alt="Sikuli Agent Desktop Coming Soon" height="48"></a>
   </p>
@@ -23,14 +23,19 @@
 
 ---
 
-## Status Rilis — Coming Soon
+## Unduh Rilis Terbaru
 
-> **Coming Soon:** Sikuli Agent Android saat ini sedang dalam tahap penyempurnaan akhir menuju rilis publik stabil. Berkas instalasi resmi (`.apk`) dan verifikasi integritas (`SHA256SUMS.txt`) akan segera tersedia pada halaman [GitHub Releases](https://github.com/tuahafriadi/sikuli-agent-mobile/releases).
+Unduh berkas resmi **Sikuli Agent v1.3.0 — Flip** dari halaman [GitHub Releases (`v1.3.0`)](https://github.com/tuahafriadi/sikuli-agent-mobile/releases/tag/v1.3.0):
 
-| Berkas | Format | Status | Keterangan |
-| :--- | :--- | :--- | :--- |
-| **Sikuli Agent Android** | Android Package (`.apk`) | **Coming Soon** | Paket instalasi resmi Sikuli Agent Android |
-| **`SHA256SUMS.txt`** | Plain Text | **Coming Soon** | Nilai verifikasi integritas berkas sebelum pemasangan |
+| Berkas | Format | Ukuran | Keterangan | Tautan |
+| :--- | :--- | :--- | :--- | :--- |
+| **`Sikuli-Agent-v1.3.0.apk`** *(Disarankan)* | Android Package (`.apk`) | 46,84 MB | Paket instalasi resmi Sikuli Agent v1.3.0 (Flip) | [Unduh APK](https://github.com/tuahafriadi/sikuli-agent-mobile/releases/latest/download/Sikuli-Agent-v1.3.0.apk) |
+| **`SHA256SUMS.txt`** | Plain Text | < 1 KB | Nilai verifikasi integritas berkas sebelum pemasangan | [Lihat Checksum](https://github.com/tuahafriadi/sikuli-agent-mobile/releases/latest/download/SHA256SUMS.txt) |
+
+**SHA-256 Resmi (`v1.3.0`):**
+```text
+9bdac6d2cb8946231ec174a5e0b6fcefa64f3adf5f6a9bae1a5b0347a2d5c7be  Sikuli-Agent-v1.3.0.apk
+```
 
 ---
 
@@ -47,28 +52,22 @@
 
 ## Fitur Utama
 
-- **Smart Presensi & Pengingat Jadwal:** membantu memantau sesi presensi yang sedang berlangsung, dilengkapi pengingat jadwal, alarm presensi dengan pilihan tampilan tema, serta pemberitahuan untuk pertemuan yang terlewat.
-- **Ruang Kuliah & Ruang Tugas:** menampilkan jadwal perkuliahan mingguan beserta dosen pengampu, rincian pertemuan, daftar tugas, dan pengingat tenggat waktu.
+- **100% Gratis untuk Mahasiswa UMRI:** seluruh fitur Smart Campus dan akses pertemuan 1–16 terbuka penuh tanpa biaya.
+- **Desain Baru "Flip":** tampilan hitam minimalis, navigasi bawah adaptif, dan animasi halus yang nyaman digunakan.
+- **Smart Presensi & Kunci Kode H-1:** tempel pesan kelas atau kunci kode dari dosen H-1 sebelum jadwal dibuka, dilengkapi pengingat tegas agar tidak terlewat absen.
+- **Split Screen Ruang Tugas:** bandingkan instruksi portal akademik dan kumpulkan tugas langsung di dalam aplikasi tanpa login ulang.
 - **Rekap Kehadiran & Informasi Akademik:** menyajikan persentase kehadiran per mata kuliah, indikator pemenuhan syarat UAS (`>= 75%`), serta ringkasan informasi akademik mahasiswa.
-- **Forum Samar UMRI:** ruang diskusi kampus berbasis kanal (Umum, Fakultas, dan Program Studi) dengan identitas alias yang menjaga privasi mahasiswa, dilengkapi fitur pencarian dan pesan pribadi.
-- **Personalisasi Tampilan:** mendukung beberapa pilihan tema antarmuka dan pembaruan aplikasi langsung dari menu pengaturan.
+- **Forum Samar UMRI:** ruang diskusi kampus berbasis kanal (Umum, Fakultas, dan Program Studi) dengan identitas alias permanen, geser untuk balas (*swipe-to-reply*), pencarian, dan notifikasi real-time.
 
-### Perbandingan Akses FREE & PRO
+### Akses Layanan
 
-Tersedia dalam satu aplikasi universal; peningkatan akses dapat diaktifkan melalui kode aktivasi resmi Seroja Labs:
-
-| Layanan | FREE | PRO |
-| :--- | :--- | :--- |
-| Jadwal kuliah, ruang tugas, rekap kehadiran, info akademik, & Forum Samar | Termasuk | Termasuk |
-| Akses riwayat pertemuan perkuliahan | Minggu 1–8 | Minggu 1–16 penuh |
-| Pengingat jadwal & pemberitahuan sesi perkuliahan | Termasuk | Termasuk |
-| Fitur Smart Presensi lanjutan | Terbatas | Penuh |
+**100% Gratis untuk Mahasiswa UMRI** — pada rilis **`v1.3.0 (Flip)`**, seluruh fitur utama termasuk jadwal kuliah, ruang tugas, rekap kehadiran, riwayat pertemuan 1–16 penuh, Smart Presensi, dan Forum Samar terbuka tanpa biaya.
 
 ---
 
 ## Panduan Instalasi
 
-1. Unduh **`Sikuli-Agent-v1.2.0.apk`** melalui tombol unduh di atas.
+1. Unduh **`Sikuli-Agent-v1.3.0.apk`** melalui tombol unduh di atas.
 2. *(Disarankan)* Cocokkan nilai hash berkas dengan `SHA256SUMS.txt` untuk memastikan keaslian berkas.
 3. Buka berkas APK di perangkat Anda. Jika diminta oleh sistem Android, aktifkan izin **Pasang aplikasi dari sumber ini (*Install unknown apps*)**.
 4. Selesaikan pemasangan, lalu masuk menggunakan akun portal akademik UMRI Anda.
@@ -89,7 +88,7 @@ Tersedia dalam satu aplikasi universal; peningkatan akses dapat diaktifkan melal
 
 | Pertanyaan / Kendala | Solusi |
 | :--- | :--- |
-| **Muncul pesan *"Aplikasi tidak terpasang"* saat memperbarui dari versi uji coba lama.** | Hapus (*uninstall*) versi uji coba lama terlebih dahulu, kemudian pasang `Sikuli-Agent-v1.2.0.apk`. Untuk pembaruan versi resmi selanjutnya, pemasangan dapat langsung dilakukan tanpa perlu menghapus aplikasi. |
+| **Muncul pesan *"Aplikasi tidak terpasang"* saat memperbarui dari versi uji coba lama.** | Hapus (*uninstall*) versi uji coba lama terlebih dahulu, kemudian pasang `Sikuli-Agent-v1.3.0.apk`. Untuk pembaruan versi resmi selanjutnya, pemasangan dapat langsung dilakukan tanpa perlu menghapus aplikasi. |
 | **Muncul peringatan *Google Play Protect* saat pemasangan.** | Hal ini umum terjadi pada aplikasi yang diunduh di luar Google Play Store. Pastikan berkas berasal dari repositori resmi ini dan cocok dengan `SHA256SUMS.txt`, lalu pilih **Tetap pasang**. |
 | **Notifikasi atau pengingat presensi terlambat muncul.** | Buka **Pengaturan Perangkat → Baterai → Sikuli Agent**, atur ke **Tanpa pembatasan (*Unrestricted*)**, serta pastikan izin **Notifikasi** dan **Alarm** dalam keadaan aktif. |
 | **Gagal memuat data jadwal atau portal tidak merespons.** | Pastikan koneksi internet stabil dan cek apakah portal `sikuli.umri.ac.id` sedang dalam pemeliharaan. Jika portal normal namun aplikasi terkendala, kirimkan laporan melalui menu **Lapor Bug** di dalam aplikasi. |
