@@ -101,11 +101,11 @@ Masih memerlukan bantuan? [Buka Issue di repositori ini](https://github.com/tuah
 
 | Tautan | Keterangan |
 | :--- | :--- |
+| [Portal Resmi Seroja Labs](https://serojalabs.sbs/sikuliagent) | Halaman informasi dan layanan resmi Sikuli Agent |
 | [Releases & Changelog](https://github.com/tuahafriadi/sikuli-agent-mobile/releases) | Daftar rilis resmi APK dan catatan pembaruan versi |
 | [Sikuli Agent Desktop (Windows)](https://github.com/tuahafriadi/sikuli-agent-desktop) | Aplikasi pendamping resmi untuk komputer Windows |
 | [UU Pelindungan Data Pribadi (UU No. 27/2022)](https://peraturan.bpk.go.id/Details/229798/uu-no-27-tahun-2022) | Rujukan resmi regulasi Pelindungan Data Pribadi Republik Indonesia (JDIH BPK RI) |
 | [UU Informasi & Transaksi Elektronik (UU No. 1/2024)](https://peraturan.bpk.go.id/Details/274494/uu-no-1-tahun-2024) | Rujukan resmi regulasi etika dan transaksi elektronik Republik Indonesia (JDIH BPK RI) |
-| [Portal Resmi Seroja Labs](https://serojalabs.sbs/project/sikuli-agent-app/) | Halaman informasi dan layanan resmi Sikuli Agent |
 
 ---
 
