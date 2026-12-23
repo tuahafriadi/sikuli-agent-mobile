@@ -10,7 +10,7 @@
     <a href="https://serojalabs.sbs/sikuliagent"><img src="https://img.shields.io/badge/website-serojalabs.sbs-0f172a?style=flat-square" alt="Website Seroja Labs"></a>
   </p>
   <p>
-    <a href="https://github.com/tuahafriadi/sikuli-agent-mobile/releases/latest/download/Sikuli-Agent-v1.3.0.apk"><img src="assets/download-android.svg" alt="Download Sikuli Agent Android APK v1.3.0 Flip" height="48"></a>
+    <a href="https://github.com/tuahafriadi/sikuli-agent-mobile/releases/latest/download/Sikuli-Agent-v1.3.1.apk"><img src="assets/download-android.svg" alt="Download Sikuli Agent Android APK v1.3.1 Flip" height="48"></a>
     &nbsp;
     <a href="https://github.com/tuahafriadi/sikuli-agent-desktop"><img src="https://img.shields.io/badge/Windows%20Desktop-Coming%20Soon-0f172a?style=for-the-badge&logo=windows11&logoColor=38bdf8" alt="Sikuli Agent Desktop Coming Soon" height="48"></a>
   </p>
@@ -25,16 +25,16 @@
 
 ## Unduh Rilis Terbaru
 
-Unduh berkas resmi **Sikuli Agent v1.3.0 — Flip** dari halaman [GitHub Releases (`v1.3.0`)](https://github.com/tuahafriadi/sikuli-agent-mobile/releases/tag/v1.3.0):
+Unduh berkas resmi **Sikuli Agent v1.3.1 — Flip** dari halaman [GitHub Releases (`v1.3.1`)](https://github.com/tuahafriadi/sikuli-agent-mobile/releases/tag/v1.3.1):
 
 | Berkas | Format | Ukuran | Keterangan | Tautan |
 | :--- | :--- | :--- | :--- | :--- |
-| **`Sikuli-Agent-v1.3.0.apk`** *(Disarankan)* | Android Package (`.apk`) | 46,84 MB | Paket instalasi resmi Sikuli Agent v1.3.0 (Flip) | [Unduh APK](https://github.com/tuahafriadi/sikuli-agent-mobile/releases/latest/download/Sikuli-Agent-v1.3.0.apk) |
+| **`Sikuli-Agent-v1.3.1.apk`** *(Disarankan)* | Android Package (`.apk`) | 47,00 MB | Paket instalasi resmi Sikuli Agent v1.3.1 (Flip) | [Unduh APK](https://github.com/tuahafriadi/sikuli-agent-mobile/releases/latest/download/Sikuli-Agent-v1.3.1.apk) |
 | **`SHA256SUMS.txt`** | Plain Text | < 1 KB | Nilai verifikasi integritas berkas sebelum pemasangan | [Lihat Checksum](https://github.com/tuahafriadi/sikuli-agent-mobile/releases/latest/download/SHA256SUMS.txt) |
 
-**SHA-256 Resmi (`v1.3.0`):**
+**SHA-256 Resmi (`v1.3.1`):**
 ```text
-9bdac6d2cb8946231ec174a5e0b6fcefa64f3adf5f6a9bae1a5b0347a2d5c7be  Sikuli-Agent-v1.3.0.apk
+6b067560f73cd50d38b633020e7c94481b6aed98ad9e61e9175fcf501b137dec  Sikuli-Agent-v1.3.1.apk
 ```
 
 ---
@@ -61,13 +61,13 @@ Unduh berkas resmi **Sikuli Agent v1.3.0 — Flip** dari halaman [GitHub Release
 
 ### Akses Layanan
 
-**100% Gratis untuk Mahasiswa UMRI** — pada rilis **`v1.3.0 (Flip)`**, seluruh fitur utama termasuk jadwal kuliah, ruang tugas, rekap kehadiran, riwayat pertemuan 1–16 penuh, Smart Presensi, dan Forum Samar terbuka tanpa biaya.
+**100% Gratis untuk Mahasiswa UMRI** — pada rilis **`v1.3.1 (Flip)`**, seluruh fitur utama termasuk jadwal kuliah, ruang tugas, rekap kehadiran, riwayat pertemuan 1–16 penuh, Smart Presensi, dan Forum Samar terbuka tanpa biaya.
 
 ---
 
 ## Panduan Instalasi
 
-1. Unduh **`Sikuli-Agent-v1.3.0.apk`** melalui tombol unduh di atas.
+1. Unduh **`Sikuli-Agent-v1.3.1.apk`** melalui tombol unduh di atas.
 2. *(Disarankan)* Cocokkan nilai hash berkas dengan `SHA256SUMS.txt` untuk memastikan keaslian berkas.
 3. Buka berkas APK di perangkat Anda. Jika diminta oleh sistem Android, aktifkan izin **Pasang aplikasi dari sumber ini (*Install unknown apps*)**.
 4. Selesaikan pemasangan, lalu masuk menggunakan akun portal akademik UMRI Anda.
@@ -88,7 +88,7 @@ Unduh berkas resmi **Sikuli Agent v1.3.0 — Flip** dari halaman [GitHub Release
 
 | Pertanyaan / Kendala | Solusi |
 | :--- | :--- |
-| **Muncul pesan *"Aplikasi tidak terpasang"* saat memperbarui dari versi uji coba lama.** | Hapus (*uninstall*) versi uji coba lama terlebih dahulu, kemudian pasang `Sikuli-Agent-v1.3.0.apk`. Untuk pembaruan versi resmi selanjutnya, pemasangan dapat langsung dilakukan tanpa perlu menghapus aplikasi. |
+| **Muncul pesan *"Aplikasi tidak terpasang"* saat memperbarui dari versi uji coba lama.** | Hapus (*uninstall*) versi uji coba lama terlebih dahulu, kemudian pasang `Sikuli-Agent-v1.3.1.apk`. Untuk pembaruan versi resmi selanjutnya, pemasangan dapat langsung dilakukan tanpa perlu menghapus aplikasi. |
 | **Muncul peringatan *Google Play Protect* saat pemasangan.** | Hal ini umum terjadi pada aplikasi yang diunduh di luar Google Play Store. Pastikan berkas berasal dari repositori resmi ini dan cocok dengan `SHA256SUMS.txt`, lalu pilih **Tetap pasang**. |
 | **Notifikasi atau pengingat presensi terlambat muncul.** | Buka **Pengaturan Perangkat → Baterai → Sikuli Agent**, atur ke **Tanpa pembatasan (*Unrestricted*)**, serta pastikan izin **Notifikasi** dan **Alarm** dalam keadaan aktif. |
 | **Gagal memuat data jadwal atau portal tidak merespons.** | Pastikan koneksi internet stabil dan cek apakah portal `sikuli.umri.ac.id` sedang dalam pemeliharaan. Jika portal normal namun aplikasi terkendala, kirimkan laporan melalui menu **Lapor Bug** di dalam aplikasi. |
