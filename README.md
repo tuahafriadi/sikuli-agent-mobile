@@ -34,7 +34,7 @@ Unduh berkas resmi **Sikuli Agent v1.3.1 — Flip** dari halaman [GitHub Release
 
 **SHA-256 Resmi (`v1.3.1`):**
 ```text
-6b067560f73cd50d38b633020e7c94481b6aed98ad9e61e9175fcf501b137dec  Sikuli-Agent-v1.3.1.apk
+b368bbac7caa3bf7829269938b5b5a7860d82c9e705cfd3bb18b10590c86f99a  Sikuli-Agent-v1.3.1.apk
 ```
 
 ---
